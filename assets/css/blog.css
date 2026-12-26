@@ -1,0 +1,56 @@
+/* Botões, topo da página e chamada final (mesmas regras das outras páginas internas) */
+.btn { display: inline-block; padding: 14px 28px; font-size: 1rem; font-weight: 600; text-decoration: none; border-radius: 30px; transition: all 0.3s ease; cursor: pointer; text-align: center; }
+.btn-primary { background-color: var(--accent); color: #ffffff; border: 1px solid var(--accent); box-shadow: 0 4px 15px rgba(var(--accent-rgb), 0.3); }
+.btn-primary:hover { background-color: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(var(--accent-rgb), 0.5); }
+.btn-secondary { background-color: transparent; color: #ffffff; border: 1px solid #4a4d55; }
+.btn-secondary:hover { border-color: var(--accent-text); color: var(--accent-text); background-color: rgba(var(--accent-rgb), 0.05); transform: translateY(-2px); }
+.page-hero { padding: 160px 20px 80px; text-align: center; background-color: #171026; border-bottom: 1px solid rgba(255,255,255,0.05); }
+.overline { display: block; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 4px; color: var(--accent-text); margin-bottom: 20px; font-weight: 600; }
+.page-title { font-family: 'Montserrat', sans-serif; font-size: 3.5rem; font-weight: 800; line-height: 1.1; letter-spacing: -1px; margin-bottom: 20px; color: #ffffff; }
+.page-subtitle { font-size: 1.25rem; color: #b0b5c0; max-width: 700px; margin: 0 auto; }
+.banner-cta { background: linear-gradient(135deg, var(--accent), var(--accent-2)); border-radius: 20px; padding: 60px 40px; text-align: center; margin-top: 80px; }
+.banner-cta h2 { font-family: 'Montserrat', sans-serif; font-size: 2.5rem; color: #ffffff; margin-bottom: 20px; font-weight: 800; }
+.banner-cta .btn-primary { background-color: #ffffff; color: var(--accent); border-color: #ffffff; }
+.banner-cta .btn-primary:hover { background-color: #f0f0f0; }
+@media (max-width: 992px) { .footer-grid { grid-template-columns: 1fr; } }
+@media (max-width: 768px) {
+    .header-container { flex-direction: column; gap: 15px; } .main-nav ul { gap: 12px 20px; flex-wrap: wrap; justify-content: center; }
+    .page-title { font-size: 2.5rem; } .banner-cta h2 { font-size: 1.8rem; }
+    .footer-bottom { flex-direction: column; text-align: center; gap: 15px; }
+}
+
+/* Blog: listagem e artigo */
+.post-container { max-width: 800px; }
+.post-hero { padding-bottom: 60px; }
+.post-hero .page-title { font-size: 2.6rem; line-height: 1.2; }
+.post-meta { color: var(--text-dim); font-size: 0.95rem; }
+
+.blog-section { padding: 80px 0 100px; }
+.blog-item { padding: 32px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+.blog-item-title { font-family: 'Montserrat', sans-serif; font-size: 1.5rem; line-height: 1.3; margin: 8px 0 10px; }
+.blog-item-title a { color: var(--text); text-decoration: none; }
+.blog-item-title a:hover { color: var(--accent-text); }
+.blog-item-text { color: var(--text-muted); }
+
+.post-content { padding: 60px 0 0; font-size: 1.125rem; line-height: 1.8; color: #d5d8df; }
+.post-content h2 { font-family: 'Montserrat', sans-serif; font-size: 1.6rem; line-height: 1.3; color: var(--text); margin: 48px 0 16px; }
+.post-content p { margin-bottom: 20px; }
+.post-content ul, .post-content ol { margin: 0 0 20px 24px; }
+.post-content li { margin-bottom: 10px; }
+.post-content strong { color: var(--text); }
+.post-content a { color: var(--accent-text); }
+.post-content table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; margin: 0 0 24px; font-size: 1rem; line-height: 1.5; }
+.post-content th, .post-content td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+.post-content th { color: var(--text); background-color: var(--surface); }
+
+.post-cta { margin-top: 64px; }
+.post-cta h2 { font-size: 1.8rem; }
+.post-cta p { color: #ffffff; margin-bottom: 24px; }
+.post-back { text-align: center; margin: 40px 0 100px; }
+.post-back a { color: var(--accent-text); }
+
+@media (max-width: 768px) {
+    .post-hero .page-title { font-size: 1.9rem; }
+    .post-content { font-size: 1.05rem; padding-top: 40px; }
+    .post-content h2 { font-size: 1.35rem; }
+}
