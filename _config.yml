@@ -15,5 +15,13 @@ exclude:
 defaults:
   - scope:
       path: ""
+      type: posts
+    values:
+      layout: post
+      css: blog
+      permalink: /blog/:title/
+      author: Paulo Pedrosa Jr.
+  - scope:
+      path: ""
     values:
       image: /assets/img/og-drivati.png

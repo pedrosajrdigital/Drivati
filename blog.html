@@ -1,0 +1,25 @@
+---
+layout: default
+title: "Blog | Drivati"
+description: "Artigos sobre animação 3D de produto, vídeos, site e presença no Google para indústrias e empresas B2B."
+css: blog
+---
+    <section class="page-hero">
+        <div class="container">
+            <span class="overline">Blog</span>
+            <h1 class="page-title">Artigos</h1>
+            <p class="page-subtitle">Animação 3D de produto, vídeos, site e presença no Google para indústrias e empresas B2B.</p>
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <div class="container post-container">
+            {% for post in site.posts %}
+            <article class="blog-item">
+                <p class="post-meta">{{ post.date | date: "%d/%m/%Y" }}</p>
+                <h2 class="blog-item-title"><a href="{{ post.url | relative_url }}">{{ post.heading | default: post.title }}</a></h2>
+                <p class="blog-item-text">{{ post.description }}</p>
+            </article>
+            {% endfor %}
+        </div>
+    </section>

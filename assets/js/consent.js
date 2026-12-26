@@ -53,7 +53,7 @@
         banner.setAttribute('aria-label', 'Aviso de cookies');
         banner.innerHTML =
             '<p>Este site usa cookies de estatística (Google Analytics) para entender o que funciona. ' +
-            '<a href="politica-privacidade.html">Saiba mais</a></p>' +
+            '<a href="/politica-privacidade.html">Saiba mais</a></p>' +
             '<div class="cookie-actions">' +
             '<button type="button" class="cookie-btn" data-choice="declined">Recusar</button>' +
             '<button type="button" class="cookie-btn cookie-btn--primary" data-choice="accepted">Aceitar</button>' +

@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<article>
+    <header class="page-hero post-hero">
+        <div class="container post-container">
+            <span class="overline">Blog</span>
+            <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
+            <p class="post-meta">{{ page.date | date: "%d/%m/%Y" }} · {{ page.author }}</p>
+        </div>
+    </header>
+
+    <div class="container post-container">
+        <div class="post-content">
+            {{ content }}
+        </div>
+
+        <aside class="banner-cta post-cta">
+            <h2>Vamos conversar sobre o seu projeto.</h2>
+            <p>Entregas, prazos e valor ficam por escrito antes de começar.</p>
+            <a href="https://wa.me/5515981027080?text={{ page.wa_text | default: 'Olá, vim pelo blog da Drivati.' | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener" class="btn btn-primary">Falar com a Drivati</a>
+        </aside>
+
+        <p class="post-back"><a href="/blog.html">Ver todos os artigos</a></p>
+    </div>
+</article>
