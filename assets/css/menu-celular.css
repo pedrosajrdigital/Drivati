@@ -2,4 +2,6 @@
 @media (max-width: 768px) {
     .site-header .main-nav ul { gap: 12px; }
     .site-header .main-nav a { font-size: 0.82rem; }
+    /* Home: o cabeçalho cobria a primeira linha do topo */
+    section.hero { padding-top: 160px; }
 }
