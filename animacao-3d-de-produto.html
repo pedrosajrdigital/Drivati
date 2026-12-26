@@ -1,0 +1,106 @@
+---
+layout: default
+title: "Animação 3D de produto para indústrias | Drivati"
+description: "Vídeos e animações 3D de produto para indústrias e empresas B2B, a partir de R$ 2.200, com escopo, prazo e valor combinados por escrito."
+css: animacao-3d
+wa_text: "Olá, vim pela página de animações 3D e quero um orçamento."
+# Antes de publicar, preencher os campos abaixo. Campo vazio = bloco não aparece.
+video_id: ""            # código do vídeo no YouTube (corte do AOX-M-Z)
+video_title: "Atuador elétrico AOX-M-Z em corte, com o mecanismo em funcionamento"
+depoimento: ""
+depoimento_autor: ""    # nome, cargo e empresa
+---
+{% capture wa %}https://wa.me/5515981027080?text={{ page.wa_text | url_encode | replace: '+', '%20' }}{% endcapture %}
+    <section class="page-hero">
+        <div class="container">
+            <span class="overline">Animação 3D de produto</span>
+            <h1 class="page-title">Vídeos e animações 3D de produto para indústrias e empresas B2B</h1>
+            <p class="page-subtitle">A Drivati mostra como o seu produto funciona por dentro, inclusive o que uma câmera não alcança.</p>
+            <a href="{{ wa }}" target="_blank" rel="noopener" class="btn btn-primary hero-btn">Pedir um orçamento no WhatsApp</a>
+            <p class="hero-note">A partir de R$ 2.200. Atendemos em todo o Brasil.</p>
+        </div>
+    </section>
+
+    {% if page.video_id != "" %}
+    <section class="a3d-section a3d-video">
+        <div class="container a3d-narrow">
+            <div class="video-frame">
+                <button type="button" class="video-play" data-video-id="{{ page.video_id }}" data-video-title="{{ page.video_title | escape }}" aria-label="Reproduzir: {{ page.video_title | escape }}">
+                    <svg viewBox="0 0 24 24" width="56" height="56" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+                    <span>{{ page.video_title }}</span>
+                </button>
+            </div>
+            <p class="a3d-note">Animação produzida para a Bongas. O vídeo só é carregado do YouTube depois que você clica em reproduzir.</p>
+        </div>
+    </section>
+    {% endif %}
+
+    <section class="a3d-section">
+        <div class="container">
+            <h2 class="section-title">O que está incluído</h2>
+            <div class="a3d-grid">
+                <div class="a3d-card"><h3>Roteiro</h3><p>Uma pergunta do comprador por vídeo, respondida do começo ao fim.</p></div>
+                <div class="a3d-card"><h3>Preparação do modelo 3D</h3><p>O arquivo da sua empresa é convertido e simplificado para a animação.</p></div>
+                <div class="a3d-card"><h3>Animação</h3><p>Movimento, corte e vista interna, com conferência da sua área técnica.</p></div>
+                <div class="a3d-card"><h3>Arquivo final</h3><p>Vídeo pronto para o site, a apresentação comercial, o treinamento e o LinkedIn.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="a3d-section a3d-section--alt">
+        <div class="container a3d-narrow">
+            <h2 class="section-title">Valores</h2>
+            <p class="a3d-lead">Condição válida para os três primeiros projetos, em troca de um depoimento e da autorização para exibir a peça.</p>
+            <div class="a3d-table">
+                <table>
+                    <thead><tr><th scope="col">Item</th><th scope="col">15 segundos</th><th scope="col">30 segundos</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Valor, com arquivo 3D da empresa</th><td><strong>R$ 2.200</strong></td><td><strong>R$ 3.500</strong></td></tr>
+                        <tr><th scope="row">Rodadas de ajuste</th><td>2</td><td>2</td></tr>
+                        <tr><th scope="row">Prazo após receber o material</th><td>15 dias úteis</td><td>20 dias úteis</td></tr>
+                        <tr><th scope="row">Pagamento</th><td>50% no início e 50% na entrega</td><td>50% no início e 50% na entrega</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="a3d-note">Sem arquivo 3D, a modelagem é orçada à parte. Entregas, prazos e valor ficam por escrito antes de começar.</p>
+        </div>
+    </section>
+
+    <section class="a3d-section">
+        <div class="container a3d-narrow">
+            <h2 class="section-title">Trabalho que dá para conferir</h2>
+            <p class="a3d-lead">As animações de produto da Drivati foram feitas para a Bongas, especialista em automação de válvulas e sistemas industriais. No mesmo projeto foram 54 vídeos produzidos internamente, entre animações, tutoriais e captações, com mais de 650 mil visualizações somadas no YouTube.</p>
+            {% if page.depoimento != "" %}
+            <blockquote class="a3d-quote"><p>{{ page.depoimento }}</p><footer>{{ page.depoimento_autor }}</footer></blockquote>
+            {% endif %}
+            <p><a href="/criacoes.html" class="a3d-link">Ver vídeos e criações</a></p>
+
+            <h2 class="section-title a3d-spaced">Antes de pedir um orçamento</h2>
+            <ul class="a3d-list">
+                <li><a href="/blog/que-arquivo-enviar-animacao-3d/" class="a3d-link">Que arquivo enviar para criar uma animação 3D de produto?</a></li>
+                <li><a href="/blog/quanto-custa-animacao-3d-de-produto/" class="a3d-link">Quanto custa uma animação 3D de produto industrial?</a></li>
+            </ul>
+
+            <div class="banner-cta">
+                <h2>Vamos conversar sobre o seu projeto.</h2>
+                <a href="{{ wa }}" target="_blank" rel="noopener" class="btn btn-primary">Pedir um orçamento no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    {% if page.video_id != "" %}
+    <script>
+    (function () {
+        var btn = document.querySelector('.video-play');
+        btn.addEventListener('click', function () {
+            var f = document.createElement('iframe');
+            f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(btn.getAttribute('data-video-id')) + '?autoplay=1&rel=0';
+            f.title = btn.getAttribute('data-video-title');
+            f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+            f.setAttribute('allowfullscreen', '');
+            f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            btn.parentNode.replaceChild(f, btn);
+        });
+    })();
+    </script>
+    {% endif %}
