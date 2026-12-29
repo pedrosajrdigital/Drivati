@@ -68,3 +68,5 @@ Um exemplo do primeiro tipo está na página de [vídeos e criações](/criacoes
 ## Antes de pedir um orçamento
 
 Três informações permitem uma resposta mais precisa: qual é o produto, qual dúvida do comprador o vídeo precisa responder e se existe um arquivo 3D. O artigo [Que arquivo enviar para criar uma animação 3D de produto?](/blog/que-arquivo-enviar-animacao-3d/) explica quais formatos servem.
+
+Os valores, o prazo e o que está incluído nos projetos da Drivati estão na página de [animação 3D de produto](/animacao-3d-de-produto.html).
